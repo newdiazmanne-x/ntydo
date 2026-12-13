@@ -1,0 +1,24 @@
+NTYDO — Proprietary License
+
+Copyright (c) 2026 Emmanuel Díaz Ortega. All rights reserved.
+Author & Rights Holder: Emmanuel Díaz Ortega
+Contact: newdiazmanne@gmail.com
+
+Free Tier (public repository "ntydo"):
+  Free to clone, inspect, run locally with uv (UV_LINK_MODE=copy), and test
+  via ./scripts/smoke-test-packages.sh --json and
+  ./scripts/nist-release-check.sh. Redistribution or derivative works must
+  preserve this copyright and attribution notice. No commercial use and no
+  redistribution for sale without prior written permission from
+  Emmanuel Díaz Ortega.
+
+Pro / Super-Admin Tier (private repository "ntydo-admin", paid version):
+  Proprietary and confidential. Access only for Emmanuel Díaz Ortega and
+  persons he authorizes in writing, over Tailscale Zero Trust only.
+  Commercial licensing: newdiazmanne@gmail.com.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL EMMANUEL DÍAZ ORTEGA BE LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM
+THE SOFTWARE OR ITS USE.
+
+No secrets, API keys, tokens, or credentials in any repository or document.
